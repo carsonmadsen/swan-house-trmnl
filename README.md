@@ -1,4 +1,7 @@
 # swan-house-trmnl
 
-Artwork for a TRMNL X wedding countdown: Swan House, Atlanta, in four seasons.
-Rendered at 1872×1404 in 16 greys. Loaded by a private TRMNL plugin.
+Artwork for a pair of TRMNL wedding-countdown screens: Swan House, Atlanta, as an etching,
+in four seasons, by day and by night. Loaded by private TRMNL plugins.
+
+- `x/`  TRMNL X: the garden front and cascade. 1872×1404, 16 greys.
+- `og/` TRMNL OG: the entrance front and its portico. 800×480, 4 greys.
